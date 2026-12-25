@@ -1,5 +1,28 @@
 # Changelog
 
+## 3.0.0 (25/12/2026)
+
+O app foi refeito do zero em Rust. Faz tudo o que fazia antes, com os mesmos números, e agora é um programa só,
+sem precisar do Python instalado.
+
+**Novo**
+
+- Em inglês também: o app segue o idioma do Windows.
+- As listas andam pelo teclado (setas, Page Up, Page Down, Home, End) e as pastas abrem e fecham pelas setas.
+- Quando há versão nova, dá para ler o que mudou antes de atualizar.
+
+**Mudou**
+
+- Lê o disco em cerca de metade do tempo: um C: com 3,2 milhões de arquivos em 18 a 22 segundos, contra 42 da
+  versão anterior logo em seguida.
+- O mapa redesenha na hora ao entrar e voltar de pasta e ao mudar o tamanho da janela.
+- No mapa, o tamanho aparece inteiro ou não aparece. Antes podia sair cortado e parecer outro número.
+- Os títulos das pastas no mapa ficaram um pouco mais escuros, para ler melhor.
+
+**Saiu**
+
+- O `instalar.bat` e a necessidade do Python. Para usar, basta o `.exe` da release.
+
 ## 2.0.0 (21/10/2026)
 
 **Novo**
